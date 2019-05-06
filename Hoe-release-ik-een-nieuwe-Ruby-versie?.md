@@ -14,7 +14,7 @@ ruby 2.4.5p335 (2018-10-18 revision 65137) [x86_64-linux]
 ```bash
 docker tag blimpimages/circleci-rails blimpimages/circleci-rails:2.4.5
 ```
-6. Pushen naar Docker hub **met de juiste tag**. Wanneer je pusht zonder tag referentie komt je push terecht in de _latest_ tag (wat problemen kan geven wanneer een project _latest_ gebruikt, maar de geüpdate ruby versie niet aankan):
+6. Pushen naar Docker hub **met de juiste tag**. Dit pusht de volledige, gebuilde container door naar Wanneer je pusht zonder tag referentie komt je push terecht in de _latest_ tag (wat problemen kan geven wanneer een project _latest_ gebruikt, maar de geüpdate ruby versie niet aankan):
 ```bash
 docker push blimpimages/circleci-rails:2.4.5
 ```
