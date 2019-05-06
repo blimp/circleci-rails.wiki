@@ -4,7 +4,7 @@
 ```bash
 docker build -t blimpimages/circleci-rails .
 ```
-4. Run de image in een nieuwe, interactieve container om te zien of alles werkt. Geen output is normaal, bij problemen krijg je normaalgezien de nodige errors:
+4. Run de image in een nieuwe, interactieve container om te zien of alles werkt:
 ```bash
 $ docker run -it blimpimages/circleci-rails
 $ ruby -v
