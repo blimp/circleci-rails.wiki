@@ -10,7 +10,7 @@ $ docker run -it blimpimages/circleci-rails
 $ ruby -v
 ruby 2.4.5p335 (2018-10-18 revision 65137) [x86_64-linux]
 ```
-5. Tag de image met de nieuwe versienummer:
+5. Exit de container met `exit`. Tag de image met de nieuwe versienummer:
 ```bash
 docker tag blimpimages/circleci-rails blimpimages/circleci-rails:2.4.5
 ```
