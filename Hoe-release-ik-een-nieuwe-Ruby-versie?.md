@@ -1,3 +1,5 @@
+Voor je begint moet je Docker For Mac (DFM) installeren. De Homebrew versie ontbreekt enkele handigheidjes die de CLI tool van DFM ontbreekt.
+
 1. Pas `Dockerfile` aan met de gewenste Ruby versie.
 2. `cd` naar de folder waar de Dockerfile instaat, indien nodig.
 3. Maak de docker image aan:
