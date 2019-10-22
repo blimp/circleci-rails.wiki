@@ -1,7 +1,7 @@
 Voor je begint moet je Docker Desktop installeren. De Homebrew versie ontbreekt enkele handigheidjes die je niet zelf wil regelen.
 
 1. `cd` naar de root van deze repo.
-2. Pas `Dockerfile` aan met de gewenste Ruby versie. De recentste versie op moment van schrijven is **2.5.7**.
+2. Pas `Dockerfile` aan met de gewenste Ruby versie. De versie die we nodig hebben op moment van schrijven is **2.5.7**.
 3. Maak de docker image aan:
 ```bash
 docker build -t blimpimages/circleci-rails .
