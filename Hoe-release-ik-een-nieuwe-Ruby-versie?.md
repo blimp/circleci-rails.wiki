@@ -6,10 +6,9 @@ Voor je begint moet je Docker Desktop installeren. De Homebrew versie ontbreekt 
 ```bash
 docker build -t blimpimages/circleci-rails .
 ```
-4. Run de image in een nieuwe, interactieve container om te zien of alles werkt:
+4. Controleer de Ruby versie v/d container door een commando in de image uit te voeren:
 ```bash
-$ docker run -it blimpimages/circleci-rails
-$ ruby -v
+$ docker run blimpimages/circleci-rails:2.5.7 ruby -v
 ruby 2.5.7p206 (2019-10-01 revision 67816) [x86_64-linux]
 ```
 5. Exit de container met `exit`. Tag de image met de nieuwe versienummer. Stel deze gelijk aan de ruby versie die we gebruiken, om verwarring te vermijden:
