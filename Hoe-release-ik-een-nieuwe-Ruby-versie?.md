@@ -2,7 +2,7 @@ Voor je begint moet je Docker Desktop installeren. De Homebrew versie ontbreekt 
 
 1. `cd` naar de root van deze repo.
 2. Pas `Dockerfile` aan met de gewenste Ruby versie. De versie die we nodig hebben op moment van schrijven is **2.5.7**. Indien je wil opzoeken welke ruby versies Circle CI beschikbaar maakt, kan je deze opzoeken [via hun Docker Hub pagina](https://hub.docker.com/r/circleci/ruby/tags?page=1&name=2.5.7). Gebruik de filter om naar specifieke versies te zoeken.
-3. Maak de docker image aan op basis van de lokale Dockerfile. We geven die als naam de versienummer van Ruby mee:
+3. Maak de docker image aan op basis van de lokale Dockerfile. We geven die als naam de nieuwe versienummer mee:
 ```bash
 docker build -t blimpimages/circleci-rails:2.5.7 .
 ```
